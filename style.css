@@ -36,7 +36,7 @@
     position: absolute;
     background-image: url("wood.jpg");
     border: 2px solid black;
-    height:100px;
+    height:25%;
     width:150px;
     bottom:0px;
     z-index:1;
