@@ -9,7 +9,7 @@
 .container{
     height: 100vh;
     width: 100%;
-    background-image:url("tiles.jpg");
+    background-image:url(Picture/tiles.jpg);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -20,7 +20,7 @@
     height:500px;
     width:500px;
     border-radius: 50%;
-    background-image: url("wood.jpg");
+    background-image: url(Picture/wood.jpg);
     background-position: center;
     background-size: cover;
     display: flex;
@@ -34,9 +34,9 @@
 }
 .foot{
     position: absolute;
-    background-image: url("wood.jpg");
-    border: 2px solid black;
-    height:25%;
+    background-image: url(Picture/wood.jpg);
+    border: 1px solid black;
+    height:50%;
     width:150px;
     bottom:0px;
     z-index:1;
@@ -60,7 +60,7 @@
 .screen{
     height: 380px;
     width: 200px;
-    background-image: url("wallpaper.jpg");
+    background-image: url(Picture/wallpaper.jpg);
     background-position: center;
     background-size: cover;
     border-radius: 11px;
@@ -171,3 +171,4 @@
 .btn:hover{
     background: linear-gradient(45deg,white,transparent);
 }
+
